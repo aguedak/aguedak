@@ -7,7 +7,7 @@ Bhargavi-hash/Bhargavi-hash** is a ✨ _special_ ✨ repository because its `REA
 
 <img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
 
- <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+ <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Hola a todos***
 
 Soy estudiante de Informática en la Universidad Nacional del Oeste y recién estoy dando mis primeros pasos en la programación. Todavía estoy aprendiendo los conceptos básicos, pero me interesa mucho entender cómo funcionan los sistemas y poder crear mis propias aplicaciones en el futuro. De a poco voy practicando y mejorando, enfrentando errores y aprendiendo de ellos en el proceso.
 
